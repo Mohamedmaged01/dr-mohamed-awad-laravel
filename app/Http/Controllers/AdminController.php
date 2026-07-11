@@ -12,7 +12,7 @@ class AdminController extends Controller
 {
     private function setting(string $key): mixed
     {
-        return json_decode(Setting::where('key', $key)->value('value'), true);
+        return json_decode(Setting::where('key', $key)->value('value'), true) ?? [];
     }
 
     public function dashboard()
