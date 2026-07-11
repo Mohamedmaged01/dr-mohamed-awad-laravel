@@ -49,8 +49,8 @@
         <div class="flex items-center justify-between h-20">
             {{-- Logo --}}
             <a href="/" class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-full border-2 border-white shadow-md overflow-hidden bg-white">
-                    <img src="/images/dr-mohamed-awad.jpg" alt="Dr. Mohamed Awad" class="w-full h-full object-cover" />
+                <div class="w-12 h-12 rounded-full border-2 border-white shadow-md overflow-hidden bg-white p-1">
+                    <img src="/images/logo-icon.png" alt="شعار د. محمد عوض" class="w-full h-full object-contain" />
                 </div>
                 <div :class="scrolled ? 'text-gray-800 dark:text-white' : 'text-white'">
                     <h1 class="font-bold text-lg leading-tight">د. محمد عوض</h1>

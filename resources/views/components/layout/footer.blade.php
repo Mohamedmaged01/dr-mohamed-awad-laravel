@@ -25,8 +25,8 @@
             {{-- About --}}
             <div>
                 <div class="flex items-center gap-3 mb-6">
-                    <div class="w-12 h-12 rounded-full gradient-medical flex items-center justify-center text-white font-bold text-xl">
-                        م.ع
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center overflow-hidden p-1">
+                        <img src="/images/logo-icon.png" alt="شعار د. محمد عوض" class="w-full h-full object-contain" />
                     </div>
                     <div>
                         <h3 class="font-bold text-lg">د. محمد عوض</h3>
