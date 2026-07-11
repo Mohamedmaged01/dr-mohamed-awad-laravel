@@ -19,7 +19,7 @@ class PageController extends Controller
             'featuredServices' => Service::where('is_active', true)->where('is_featured', true)->orderBy('sort_order')->get(),
             'branches' => Branch::where('is_active', true)->orderBy('created_at')->get(),
             'testimonials' => Review::where('is_approved', true)->where('is_featured', true)->orderBy('id')->get(),
-            'testimonialStats' => json_decode(Setting::where('key', 'testimonial_stats')->value('value'), true),
+            'testimonialStats' => json_decode(Setting::where('key', 'testimonial_stats')->value('value'), true) ?? [],
             'faqs' => Content::where('type', ContentType::Faq)->where('is_published', true)->orderBy('published_at')->get(),
         ]);
     }
